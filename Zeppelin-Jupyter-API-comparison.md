@@ -1,6 +1,6 @@
 
 
-|NoteBook operations| [Zeppelin](https://zeppelin.apache.org/docs/0.7.0/rest-api/rest-notebook.html#get-the-status-of-a-single-paragraph)| [Jupyter](https://github.com/jupyter/jupyter/wiki/Jupyter-Notebook-Server-API#Sessions-API)|
+|NoteBook operations| Zeppelin| Jupyter|
 |---|---| --- |
 |1.List notes| **/api/notebook** <br/><br/>This GET method lists the available notes on your server and returns the name and id of all notes.| **/api/contents/[path]/[file]** <br/><br/>This GET method returns a model for the base directory.<br/>**Note -** It lists the names of all the files and folders in the base directory unlike Zeppelin which lists only the notebooks.|
 |2.Create note| **/api/notebook** <br/><br/>This POST method creates a new note using the given name or default name if none given.| **/api/contents/[path]** <br/><br/>This POST method creates a new file with name as "untitled".Name cannot be specified  while creating the file.<br/>**Note -** Instead of creating a note , a blank file without any extension is being created.|

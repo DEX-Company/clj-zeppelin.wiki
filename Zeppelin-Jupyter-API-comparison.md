@@ -13,6 +13,8 @@
 |9.Run a paragraph asynchronously|**/api/notebook/job/[noteId]/[paragraphId]**<br/><br/>This POST method runs the paragraph asynchronously by given note and paragraph id. This API always return SUCCESS even if the execution of the paragraph fails later because the API is asynchronous.|**Nil**|
 |10.Run a paragraph synchronously|**/api/notebook/job/[noteId]/[paragraphId]**<br/><br/>This POST method runs the paragraph synchronously by given note and paragraph id. This API can return SUCCESS or ERROR depending on the outcome of the paragraph execution.|**Nil**|
 
+**References**
 
-
+* Zeppelin - https://zeppelin.apache.org/docs/0.7.0/rest-api/rest-notebook.html#apache-zeppelin-notebook-rest-api
+* Jupyter - https://github.com/jupyter/jupyter/wiki/Jupyter-Notebook-Server-API#Sessions-API
 

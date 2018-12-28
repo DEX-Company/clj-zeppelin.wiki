@@ -16,5 +16,5 @@
 **References**
 
 * Zeppelin - https://zeppelin.apache.org/docs/0.7.0/rest-api/rest-notebook.html#apache-zeppelin-notebook-rest-api
-* Jupyter - https://github.com/jupyter/jupyter/wiki/Jupyter-Notebook-Server-API#Sessions-API
+* Jupyter - https://github.com/jupyter/jupyter/wiki/Jupyter-Notebook-Server-API#architecture-of-jupyter-notebook
 
